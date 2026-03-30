@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            width: 350px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .result {
+            font-size: 22px;
+            margin: 15px 0;
+        }
+
+        .confidence {
+            color: #555;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #5a67d8;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Prediction Result</h2>
+
+
+    <div class="confidence">
+        result: {{ result }}
+    </div>
+
+    <a href="/">
+        <button class="btn">Try Another Image</button>
+    </a>
+</div>
+
+</body>
+</html>
